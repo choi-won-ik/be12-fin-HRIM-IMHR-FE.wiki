@@ -1,6 +1,6 @@
 ## IMHR-FE Wiki
 
-- [Home](Home)
+### 🏠 [Home](Home)
 
 ---
 
